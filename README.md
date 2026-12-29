@@ -31,7 +31,7 @@ Open that folder in your agent.
 
 ## 2. Connect the MCP server
 
-The server is `https://mcp.hedwigai.com`. You sign in once with OAuth. A new account starts with $1 of credit and needs no card.
+The server is `https://mcp.hedwigai.com`. You sign in once with OAuth. A new account starts with $2 of credit and needs no card.
 
 **Claude Code**
 
@@ -79,7 +79,7 @@ Open `example/` in your agent, connect the server and ask it to check the refere
 
 ## No agent? Check a .bib in the browser
 
-These free tools need no account (3 checks a day, 25 entries each):
+Sign in and your first 3 checks are free, up to 100 references each. After that a check is $0.05 from your credit:
 
 - [BibTeX checker](https://www.hedwigai.com/bibtex-checker): paste a `.bib` from Overleaf or Zotero.
 - [Retraction checker](https://www.hedwigai.com/retraction-checker): find retracted papers in a reference list.
