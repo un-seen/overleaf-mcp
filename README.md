@@ -13,7 +13,7 @@ Work on an Overleaf project with the AI agent you already use. Through one hoste
 - **Check every sentence that cites a reference.** The cited work is read, and the sentence comes back supported, contradicted or unsupported, with the passage that settles it.
 - **Compile the project to a PDF.** Real TeX (Tectonic), with BibTeX and journal classes such as IEEEtran, acmart and elsarticle, up to 4 minutes a run, with nothing to install. If it fails, the failing line comes back for the agent to fix.
 
-Overleaf has no MCP server of its own. Most community servers reach a project through Overleaf's Git integration (a paid Overleaf plan) or your login. Some compile with a TeX you install yourself, and they match `\cite` keys to the `.bib`. None of them checks that a reference is real. This repository is the setup for doing that, and it works with Overleaf's free plan.
+Overleaf has [its own MCP server](https://docs.overleaf.com/integrations-and-add-ons/overleaf-mcp), for individual paid plans. It reads, edits and compiles your projects, and its documentation lists no tool that checks whether a reference is real. Most community servers reach a project through Overleaf's Git integration (a paid Overleaf plan) or your login. Some compile with a TeX you install yourself, and they match `\cite` keys to the `.bib`. None of them checks that a reference is real. This repository is the setup for doing that, and it works with Overleaf's free plan.
 
 > hedwigai is not affiliated with Overleaf.
 
